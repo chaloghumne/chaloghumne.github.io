@@ -1,0 +1,32 @@
+[
+    {
+        "title": "The road to Pangong is better when you stop",
+        "summary": "A handful of turnoffs, a thermos of chai and the argument for letting the drive be the destination.",
+        "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=82",
+        "date": "12 SEP 2025",
+        "category": "ON THE ROAD",
+        "link": "#contact",
+        "visible": true,
+        "order": 1
+    },
+    {
+        "title": "Kerala, by water and by word of mouth",
+        "summary": "Our favourite way into the backwaters starts with a local tip and ends whenever the light does.",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=82",
+        "date": "04 AUG 2025",
+        "category": "LOCAL NOTES",
+        "link": "#contact",
+        "visible": true,
+        "order": 2
+    },
+    {
+        "title": "A small guide to doing absolutely nothing in Goa",
+        "summary": "A morning swim, a long lunch and the rare holiday skill of not checking what time it is.",
+        "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1000&q=82",
+        "date": "19 JUL 2025",
+        "category": "SLOW TRAVEL",
+        "link": "#contact",
+        "visible": true,
+        "order": 3
+    }
+]

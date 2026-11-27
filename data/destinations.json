@@ -1,0 +1,68 @@
+[
+    {
+        "name": "Ladakh",
+        "region": "THE HIGH HIMALAYA",
+        "description": "Wide skies, warm apricot tea and roads that make you feel wonderfully small.",
+        "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹24,500",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 1
+    },
+    {
+        "name": "Kerala",
+        "region": "SOUTHERN INDIA",
+        "description": "Backwater mornings, spice-scented lanes and time moving at its own pace.",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹18,900",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 2
+    },
+    {
+        "name": "Meghalaya",
+        "region": "THE NORTHEAST",
+        "description": "Living root bridges, rain-soft forests and clouds that settle in for a while.",
+        "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹21,000",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 3
+    },
+    {
+        "name": "Rajasthan",
+        "region": "THE DESERT WEST",
+        "description": "Blue lanes, desert nights and old cities full of stories.",
+        "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹16,500",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 4
+    },
+    {
+        "name": "Spiti Valley",
+        "region": "THE MOUNTAIN DESERT",
+        "description": "Monasteries, river bends and a silence you can almost hear.",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹28,000",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 5
+    },
+    {
+        "name": "Andaman Islands",
+        "region": "THE BLUE FRONTIER",
+        "description": "Salt-air afternoons, clear-water days and nowhere else to be.",
+        "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1200&q=85",
+        "price": "₹32,500",
+        "link": "#packages",
+        "visible": true,
+        "featured": true,
+        "order": 6
+    }
+]

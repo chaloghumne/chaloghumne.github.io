@@ -1,0 +1,9 @@
+[
+  {"name":"Adventure, your speed","image":"https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-mountain-sun","visible":true,"order":1,"link":"#packages"},
+  {"name":"Somewhere for two","image":"https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-heart","visible":true,"order":2,"link":"#packages"},
+  {"name":"Family, out there","image":"https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-people-roof","visible":true,"order":3,"link":"#packages"},
+  {"name":"A slower kind of luxury","image":"https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-sun","visible":true,"order":4,"link":"#packages"},
+  {"name":"Wildlife & wide skies","image":"https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-binoculars","visible":true,"order":5,"link":"#packages"},
+  {"name":"Stories in every street","image":"https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-landmark","visible":true,"order":6,"link":"#packages"},
+  {"name":"Beach days, no agenda","image":"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=82","icon":"fa-solid fa-water","visible":true,"order":7,"link":"#packages"}
+]
